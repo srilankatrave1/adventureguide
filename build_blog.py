@@ -10,24 +10,62 @@ Reads every posts/<slug>.json and writes:
 
 Usage:  python3 build_blog.py
 """
-import json, glob, os, re, html
+import json, glob, os, re, html, urllib.request, urllib.error
 from datetime import date
 
 SITE = "https://srilankatrave1.github.io/adventureguide"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 esc = lambda s: html.escape(str(s or ""), quote=True)
 
+PROJECT_ID = "adventureguide-f656f"
+FS_URL = f"https://firestore.googleapis.com/v1/projects/{PROJECT_ID}/databases/(default)/documents/posts"
+
+def fs_value(v):
+    """Convert one Firestore REST value to a plain Python value."""
+    if "stringValue" in v: return v["stringValue"]
+    if "integerValue" in v: return int(v["integerValue"])
+    if "doubleValue" in v: return v["doubleValue"]
+    if "booleanValue" in v: return v["booleanValue"]
+    if "timestampValue" in v: return v["timestampValue"][:10]
+    if "nullValue" in v: return None
+    if "arrayValue" in v: return [fs_value(x) for x in v["arrayValue"].get("values", [])]
+    if "mapValue" in v: return {k: fs_value(x) for k, x in v["mapValue"].get("fields", {}).items()}
+    return None
+
+def fetch_firestore_posts():
+    """Read all articles published from the admin panel (Firebase)."""
+    posts, token = [], None
+    try:
+        while True:
+            url = FS_URL + "?pageSize=100" + (f"&pageToken={token}" if token else "")
+            with urllib.request.urlopen(url, timeout=30) as r:
+                data = json.load(r)
+            for d in data.get("documents", []):
+                p = {k: fs_value(v) for k, v in d.get("fields", {}).items()}
+                p.setdefault("slug", d["name"].rsplit("/", 1)[-1])
+                posts.append(p)
+            token = data.get("nextPageToken")
+            if not token:
+                break
+        print(f"Fetched {len(posts)} articles from Firebase")
+    except Exception as e:
+        print("Could not read Firebase (using local posts/*.json only):", e)
+    return posts
+
 def load_posts():
-    posts = []
+    posts = {}
     for f in glob.glob(os.path.join(ROOT, "posts", "*.json")):
         if os.path.basename(f) == "posts.json":
             continue
         with open(f, encoding="utf-8") as fh:
             p = json.load(fh)
         p.setdefault("slug", os.path.splitext(os.path.basename(f))[0])
-        posts.append(p)
-    posts.sort(key=lambda p: p.get("date", ""), reverse=True)
-    return posts
+        posts[p["slug"]] = p
+    for p in fetch_firestore_posts():      # Firebase wins over local files
+        if p.get("title") and p.get("content"):
+            posts[p["slug"]] = p
+    out = sorted(posts.values(), key=lambda p: p.get("date", ""), reverse=True)
+    return out
 
 NAV = """  <header class="navbar solid-nav">
     <div class="container nav-container">
@@ -200,6 +238,17 @@ def sitemap(posts):
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n")
 
+def main_sitemap(posts):
+    today = date.today().isoformat()
+    u = lambda loc, d, cf, pr: (f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{d}</lastmod>\n"
+                                f"    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>")
+    pages = [("", "weekly", "1.0"), ("destinations.html", "monthly", "0.9"), ("blog.html", "weekly", "0.9"),
+             ("tours.html", "monthly", "0.8"), ("about.html", "yearly", "0.5"), ("contact.html", "yearly", "0.6")]
+    rows = [u(f"{SITE}/{p}", today, cf, pr) for p, cf, pr in pages]
+    rows += [u(f"{SITE}/blog/{p['slug']}.html", p.get("updatedAt") or p.get("date", today), "monthly", "0.7") for p in posts]
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n")
+
 def main():
     posts = load_posts()
     os.makedirs(os.path.join(ROOT, "blog"), exist_ok=True)
@@ -209,6 +258,12 @@ def main():
             f.write(article_page(p, others))
     with open(os.path.join(ROOT, "blog", "index.html"), "w", encoding="utf-8") as f:
         f.write(index_page(posts))
+    keep = {p["slug"] + ".html" for p in posts} | {"index.html"}
+    for f in glob.glob(os.path.join(ROOT, "blog", "*.html")):   # remove deleted articles
+        if os.path.basename(f) not in keep:
+            os.remove(f)
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write(main_sitemap(posts))
     idx = [{k: v for k, v in p.items() if k != "content"} for p in posts]
     with open(os.path.join(ROOT, "posts", "posts.json"), "w", encoding="utf-8") as f:
         json.dump(idx, f, ensure_ascii=False, indent=2)

@@ -1,5 +1,8 @@
 name: Build static blog pages
 on:
+  schedule:
+    - cron: '0 */3 * * *'     # every 3 hours
+  workflow_dispatch:            # manual "Run workflow" button
   push:
     paths:
       - 'posts/*.json'
@@ -16,5 +19,5 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add blog posts/posts.json sitemap-blogs.xml
+          git add -A blog posts/posts.json sitemap-blogs.xml sitemap.xml
           git diff --staged --quiet || (git commit -m "Auto-build blog pages" && git push)

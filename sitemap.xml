@@ -41,19 +41,19 @@
 
   <!-- Blog posts (from posts/posts.json) -->
   <url>
-    <loc>https://srilankatrave1.github.io/adventureguide/posts/sigiriya-lion-rock-guide.html</loc>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/sigiriya-lion-rock-guide.html</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://srilankatrave1.github.io/adventureguide/posts/ella-train-journey-hill-country.html</loc>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/ella-train-journey-hill-country.html</loc>
     <lastmod>2026-09-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://srilankatrave1.github.io/adventureguide/posts/yala-safari-mirissa-coast-guide.html</loc>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/yala-safari-mirissa-coast-guide.html</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

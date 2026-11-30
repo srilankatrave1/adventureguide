@@ -136,7 +136,7 @@
     const slug = params.get('slug');
 
     if (slug) {
-      const fullCanonicalUrl = `https://srilankatrave1.github.io/adventureguide/article.html?slug=${encodeURIComponent(slug)}`;
+      const fullCanonicalUrl = `https://srilankatrave1.github.io/adventureguide/blog/${encodeURIComponent(slug)}.html`;
       document.getElementById('canonical-url').setAttribute('href', fullCanonicalUrl);
       document.getElementById('og-url').setAttribute('content', fullCanonicalUrl);
 

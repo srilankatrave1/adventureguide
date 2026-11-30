@@ -111,10 +111,10 @@ function createArticleCardHTML(post) {
           <span>📅 ${post.date}</span>
           <span>⏱️ ${post.readTime}</span>
         </div>
-        <h3 class="card-title"><a href="article.html?slug=${post.slug}">${post.title}</a></h3>
+        <h3 class="card-title"><a href="blog/${post.slug}.html">${post.title}</a></h3>
         <p class="card-text">${post.excerpt}</p>
         <div class="card-footer">
-          <a href="article.html?slug=${post.slug}">Read Full Story →</a>
+          <a href="blog/${post.slug}.html">Read Full Story →</a>
         </div>
       </div>
     </article>

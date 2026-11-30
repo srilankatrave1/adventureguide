@@ -1,45 +1,215 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Main pages -->
   <url>
     <loc>https://srilankatrave1.github.io/adventureguide/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://srilankatrave1.github.io/adventureguide/destinations.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://srilankatrave1.github.io/adventureguide/blog.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://srilankatrave1.github.io/adventureguide/tours.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://srilankatrave1.github.io/adventureguide/about.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://srilankatrave1.github.io/adventureguide/contact.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
-
-  <!-- Blog posts (from posts/posts.json) -->
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/where-can-you-find-sri-lanka-holiday-packages-that-include-hotels-sightseeing-and-private-transportation.html</loc>
+    <lastmod>2026-11-30T07:05:53.890Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/how-to-find-and-book-tailor-made-sri-lanka-travel-packages-from-maldives.html</loc>
+    <lastmod>2026-11-25T07:03:41.075Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/sri-lanka-holiday-packages-that-combine-relaxation-nature-and-cultural-exploration.html</loc>
+    <lastmod>2026-11-24T06:34:25.824Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/which-sri-lanka-tour-packages-from-france-suit-travellers-interested-in-heritage-and-natural-landscapes.html</loc>
+    <lastmod>2026-11-23T06:13:09.589Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/which-sri-lanka-travel-agency-in-the-netherlands-offers-customized-holiday-packages-and-local-travel-support.html</loc>
+    <lastmod>2026-11-21T06:52:59.433Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/what-should-travellers-consider-when-booking-a-sri-lanka-tour-from-germany.html</loc>
+    <lastmod>2026-11-14T04:38:49.262Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/how-can-you-choose-a-sri-lanka-travel-package-from-australia-with-hotels-transfers-and-sightseeing-included.html</loc>
+    <lastmod>2026-11-12T06:17:49.162Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/which-sri-lanka-tour-route-works-well-for-travellers-flying-from-germany-for-a-10-day-holiday.html</loc>
+    <lastmod>2026-11-07T09:12:49.354Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/which-sri-lanka-tour-packages-offer-flexible-travel-dates-and-itineraries.html</loc>
+    <lastmod>2026-11-06T11:57:35.158Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/which-sri-lanka-travel-packages-are-best-for-russian-families-couples-and-groups.html</loc>
+    <lastmod>2026-11-06T06:11:07.276Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/how-can-travellers-from-the-uk-build-a-sri-lanka-tour-around-their-must-see-attractions.html</loc>
+    <lastmod>2026-11-05T09:20:08.953Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/how-can-travellers-in-spain-choose-a-reliable-sri-lanka-travel-agency-for-their-holiday.html</loc>
+    <lastmod>2026-11-03T07:16:51.407Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/where-can-you-find-a-tailor-made-sri-lanka-travel-package-from-switzerland.html</loc>
+    <lastmod>2026-11-02T09:48:16.442Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/compare-sri-lanka-holiday-packages-from-maldives.html</loc>
+    <lastmod>2026-10-30T07:30:27.842Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/where-can-you-book-a-sri-lanka-tour-with-a-company-that-offers-personalized-holiday-packages.html</loc>
+    <lastmod>2026-10-29T09:41:02.485Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/what-to-check-before-trusting-a-sri-lanka-travel-company.html</loc>
+    <lastmod>2026-10-27T10:07:13.578Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/which-sri-lanka-holiday-packages-from-dubai-are-best-for-families-couples-and-groups.html</loc>
+    <lastmod>2026-10-27T09:41:12.427Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/choose-reliable-sri-lanka-travel-company.html</loc>
+    <lastmod>2026-10-26T06:32:40.829Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/how-can-travellers-in-spain-choose-the-best-sri-lanka-travel-agency-for-their-holiday.html</loc>
+    <lastmod>2026-10-26T11:30:29.743Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/what-accommodation-options-are-available-in-sri-lanka-tour-packages-from-italy.html</loc>
+    <lastmod>2026-10-24T06:33:55.075Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/which-sri-lanka-holiday-packages-are-suitable-for-couples-families-and-first-time-visitors.html</loc>
+    <lastmod>2026-10-23T09:49:26.622Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/how-can-travellers-book-the-right-sri-lanka-tour-package-from-italy-for-their-holiday.html</loc>
+    <lastmod>2026-10-22T11:30:00.515Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/complete-sri-lanka-tour-first-time-visitors-germany.html</loc>
+    <lastmod>2026-10-21T07:31:16.678Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/what-should-a-sri-lanka-holiday-include-for-a-relaxing-and-memorable-getaway.html</loc>
+    <lastmod>2026-10-21T06:58:06.391Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/how-can-travellers-in-germany-choose-the-right-agency-for-a-sri-lanka-holiday.html</loc>
+    <lastmod>2026-10-20T08:33:20.979Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/what-arrangements-are-needed-for-a-smooth-first-arrival-in-sri-lanka-from-the-usa.html</loc>
+    <lastmod>2026-10-19T07:28:18.722Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/what-are-the-best-sri-lanka-holiday-packages-from-the-uk-for-small-groups.html</loc>
+    <lastmod>2026-10-17T08:55:46.219Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/how-can-travellers-compare-sri-lanka-holiday-package-prices-from-dubai.html</loc>
+    <lastmod>2026-10-17T08:56:19.836Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srilankatrave1.github.io/adventureguide/blog/what-should-you-compare-before-booking-a-complete-sri-lanka-vacation.html</loc>
+    <lastmod>2026-10-16T06:37:35.894Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://srilankatrave1.github.io/adventureguide/blog/sigiriya-lion-rock-guide.html</loc>
     <lastmod>2026-10-02</lastmod>
@@ -58,5 +228,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
 </urlset>
